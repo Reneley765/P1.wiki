@@ -1,13 +1,4 @@
-Assignment 2: Come up with architectural diagrams for your application. (20 marks)
-Structural models (Pg 146 - 218)
-Class diagrams
-Behavioral models
-Data driven models (DFD's)
-Flow charts
-Use cases
-Sequence diagrams
 
-ASSIGNMENT 1
 
 **project title** - Car Renter 
 
